@@ -1,0 +1,300 @@
+<svg width="691.1999999999999" height="691.1999999999999" viewbox = "0 0 691.1999999999999 691.1999999999999"  xmlns="http://www.w3.org/2000/svg">
+<!--<json>{
+  "canvas": {
+    "width": 691.1999999999999,
+    "height": 691.1999999999999,
+    "unit": 11.301672325931674,
+    "x0": 38.263805600776465,
+    "y0": 345.59999999999997,
+    "theta0": -1.5707963267948966,
+    "viewStep": 50
+  },
+  "style": {
+    "color0": "black",
+    "color1": "black",
+    "color2": "red",
+    "color3": "orange",
+    "color4": "yellow",
+    "color5": "green",
+    "color6": "blue",
+    "color7": "purple",
+    "fill0": "black",
+    "fill1": "black",
+    "fill2": "red",
+    "fill3": "orange",
+    "fill4": "yellow",
+    "fill5": "green",
+    "fill6": "blue",
+    "fill7": "purple",
+    "line0": 3,
+    "line1": 6,
+    "line2": 2,
+    "line3": 2,
+    "line4": 2,
+    "line5": 2,
+    "line6": 2,
+    "line7": 2
+  },
+  "cursor": {
+    "x": 659.8557835270412,
+    "y": 345.60000000243986,
+    "r": 11.301672325931674,
+    "word": "",
+    "theta": 1173.3848561157981,
+    "thetaStep": 1.5707963267948966,
+    "scaleFactor": 2,
+    "font": "Arial",
+    "bezier": {
+      "cpx1": 633,
+      "cpy1": 340,
+      "cpx2": 633,
+      "cpy2": 346,
+      "x2": 636,
+      "y2": 346
+    }
+  },
+  "glyph": [
+    157,
+    157,
+    157,
+    157,
+    157,
+    157,
+    157,
+    157,
+    157,
+    157,
+    157
+  ],
+  "shapeStack": [
+    "0220:0336,0336,0336,0336,0347,0337,0337,0337,0337,",
+    "0221:0313,0336,0336,0336,0362,0203,0306,0334,0203,0335,0335,0203,0203,0334,0334,0203,0203,0335,0335,0203,0203,0334,0334,0203,0203,0335,0335,0203,0203,0334,0334,0203,0335,0203,0364,0337,0337,0337,0304,",
+    "0222:0336,0330,0336,0334,0331,0337,0336,0336,0333,0337,0337,0342,0336,0332,0337,0342,0335,0336,0332,0335,0335,0362,0203,0336,0203,0364,0335,0335,0330,0330,0330,0330,0330,0362,0203,0203,0203,0364,0337,0337,0337,",
+    "0223:0366,0336,0330,0332,0332,0332,0332,0367,0335,0335,0366,0331,0332,0332,0332,0332,0337,0367,0335,0335,",
+    "0224:0336,0336,0336,0201,0337,0223,0223,0223,0336,0201,0337,0337,0337,",
+    "0225:0336,0336,0334,0336,0331,0337,0306,0362,0203,0335,0335,0203,0335,0335,0203,0354,0335,0335,0336,0330,0337,0304,0335,0337,0337,",
+    "0226:0336,0336,0201,0334,0331,0337,0362,0203,0335,0203,0203,0203,0335,0203,0335,0203,0203,0203,0354,0335,0330,0335,0330,0330,0330,0336,0333,0337,0336,0342,0337,0336,0330,0337,0337,",
+    "0227:0336,0336,0336,0330,0341,0331,0337,0337,0337,",
+    "0230:0336,0334,0331,0337,0221,0220,0335,0336,0330,0330,0335,0337,0222,0335,0330,0330,0335,0222,0336,0331,0336,0330,0336,0330,0362,0203,0335,0337,0337,0337,0203,0203,0335,0336,0336,0203,0364,0330,0330,0362,0203,0335,0337,0337,0203,0203,0335,0336,0336,0203,0364,0335,0333,0337,0330,0330,0337,0220,0335,0224,0220,0335,0222,0225,0335,0335,0330,0335,0226,0227,0331,0331,0331,0331,0334,0334,0330,0335,0335,0224,0331,0334,0220,0335,0335,0222,0225,0331,0335,0226,0227,0335,0333,0333,0333,0336,0333,0337,",
+    "0231:0335,0331,0226,0227,0334,0334,0330,0330,0227,0335,0336,0333,0333,0337,",
+    "0232:0332,0335,0226,0220,0224,0331,0335,0222,0225,0335,0335,0330,0335,0330,0225,0331,0334,0334,0330,0330,0227,0335,0333,",
+    "0233:0332,0335,0226,0222,0225,0334,0334,0330,0330,0330,0227,0335,0333,",
+    "0234:0236,0220,0334,0224,0226,0227,0335,0335,0330,0330,0330,0221,0330,0335,0335,0224,0335,0333,0335,0225,0334,0332,0220,0330,0334,0222,0331,0332,0332,0222,0336,0336,0331,0362,0203,0335,0337,0337,0203,0203,0335,0336,0336,0203,0364,0330,0330,0362,0203,0335,0337,0337,0203,0203,0335,0336,0336,0203,0364,0335,0333,0337,0337,0330,0332,",
+    "0235:0336,0333,0337,0333,0333,0333,0336,0334,0331,0337,0221,0220,0335,0336,0330,0330,0335,0337,0222,0335,0330,0330,0335,0222,0336,0331,0336,0330,0336,0330,0362,0203,0335,0337,0337,0337,0203,0203,0335,0336,0336,0203,0364,0330,0330,0362,0203,0335,0337,0337,0203,0203,0335,0336,0336,0203,0364,0335,0333,0337,0330,0330,0337,0220,0335,0224,0220,0335,0222,0225,0335,0335,0330,0335,0331,0331,0334,0334,0330,0335,0335,0224,0331,0334,0220,0335,0335,0222,0225,0331,0335,0226,0335,0333,0333,0333,0336,0333,0337,0333,0336,0333,0337,",
+    "0236:0235,0235,0235,0235,0235,0235,0235,0235,0235,0235,0235,",
+    "01220:0333,0200,0336,0330,0332,0337,0220,0336,0331,0333,0337,",
+    "01221:0333,0200,0336,0332,0337,0221,0331,0336,0333,0337,",
+    "01222:0333,0200,0336,0332,0337,0222,0331,0336,0333,0337,",
+    "01223:0336,0333,0337,0333,0200,0336,0332,0333,0336,0330,0330,0331,0332,0330,0337,0331,0336,0330,0337,0223,0331,0331,0333,0336,0330,0332,0337,0337,",
+    "01224:0333,0200,0336,0330,0332,0331,0337,0224,0331,0336,0333,0337,",
+    "01225:0333,0200,0336,0332,0330,0337,0225,0336,0331,0333,0337,",
+    "01226:0333,0200,0336,0332,0337,0226,0331,0336,0333,0337,0331,",
+    "01227:0333,0200,0336,0330,0332,0227,0331,0333,0337,",
+    "01230:0333,0333,0333,0333,0333,0230,0333,0333,0333,0333,",
+    "01231:0333,0200,0336,0330,0332,0331,0336,0336,0330,0337,0337,0231,0331,0333,0336,0336,0331,0337,0331,0337,0337,",
+    "01232:0333,0200,0336,0330,0332,0331,0336,0330,0337,0336,0330,0232,0331,0333,0331,0333,0337,0337,",
+    "01233:0333,0200,0330,0336,0332,0331,0336,0233,0331,0333,0331,0333,0337,0337,",
+    "01234:0333,0200,0336,0332,0337,0336,0330,0330,0234,0331,0331,0333,0337,",
+    "01235:0333,0200,0336,0330,0332,0330,0330,0235,0331,0331,0331,0333,0337,",
+    "01236:0333,0200,0336,0330,0332,0337,0236,0336,0331,0333,0337,",
+    "01237:0333,0200,0336,0330,0332,0336,0332,060,062,063,067,0365,0333,0333,0331,0331,0333,0337,0337,"
+  ]
+}</json>-->	<path d = "M83 346 L82 346 L81 347 L81 346 L80 344 L79 346 L79 347 L78 346 L77 344 L76 346 L76 347 L75 346 L74 344 L74 346 L72 346 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="72" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="79" y1="337" x2="79" y2="331" style="stroke:#000000;stroke-width:3" />
+    <line x1="76" y1="337" x2="76" y2="331" style="stroke:#000000;stroke-width:3" />
+	<path d = "M76 334 L74 334 L72 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M79 334 L81 334 L82 334 L83 334 " stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="76" y1="354" x2="76" y2="360" style="stroke:#000000;stroke-width:3" />
+    <line x1="79" y1="354" x2="79" y2="360" style="stroke:#000000;stroke-width:3" />
+	<path d = "M79 357 L82 357 L83 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M76 357 L75 357 L74 357 L72 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M74 357 L72 357 L72 346 L72 334 L75 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M81 334 L83 334 L83 346 L83 357 L81 357 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="83" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="83" y1="346" x2="85" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M85,346 C88,346 88,340 86,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M86,340 C85,340 85,346 88,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M88,346 C91,346 91,340 89,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M89,340 C88,340 88,346 91,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M91,346 C93,346 93,340 92,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M92,340 C91,340 91,346 93,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="93" y1="346" x2="95" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="95" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="92" y1="353" x2="98" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="92" y1="350" x2="98" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M95 350 L95 347 L95 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M95 353 L95 354 L95 355 L95 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M93 357 L96 357 L95 359 L93 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="61" y1="346" x2="62" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M62,346 C65,346 65,340 64,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M64,340 C62,340 62,346 65,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M65,346 C68,346 68,340 67,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M67,340 C65,340 65,346 68,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M68,346 C71,346 71,340 69,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M69,340 C68,340 68,346 71,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="71" y1="346" x2="72" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="61" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="58" y1="353" x2="64" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="58" y1="350" x2="64" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M61 350 L61 347 L61 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M61 353 L61 354 L61 355 L61 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M59 357 L62 357 L61 359 L59 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="61" y1="346" x2="58" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M58 343 L58 348 L52 348 L47 348 L41 348 L41 343 L47 343 L52 343 L58 343 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="41" y1="346" x2="38" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M140 346 L139 346 L138 347 L137 346 L136 344 L136 346 L135 347 L134 346 L134 344 L133 346 L132 347 L132 346 L131 344 L130 346 L129 346 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="129" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="136" y1="337" x2="136" y2="331" style="stroke:#000000;stroke-width:3" />
+    <line x1="133" y1="337" x2="133" y2="331" style="stroke:#000000;stroke-width:3" />
+	<path d = "M133 334 L130 334 L129 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M136 334 L137 334 L139 334 L140 334 " stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="133" y1="354" x2="133" y2="360" style="stroke:#000000;stroke-width:3" />
+    <line x1="136" y1="354" x2="136" y2="360" style="stroke:#000000;stroke-width:3" />
+	<path d = "M136 357 L139 357 L140 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M133 357 L132 357 L130 357 L129 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M130 357 L129 357 L129 346 L129 334 L132 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M137 334 L140 334 L140 346 L140 357 L137 357 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="140" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="140" y1="346" x2="141" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M141,346 C144,346 144,340 143,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M143,340 C141,340 141,346 144,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M144,346 C147,346 147,340 146,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M146,340 C144,340 144,346 147,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M147,346 C150,346 150,340 148,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M148,340 C147,340 147,346 150,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="150" y1="346" x2="151" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="151" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="148" y1="353" x2="154" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="148" y1="350" x2="154" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M151 350 L151 347 L151 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M151 353 L151 354 L151 355 L151 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M150 357 L153 357 L151 359 L150 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="117" y1="346" x2="119" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M119,346 C122,346 122,340 120,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M120,340 C119,340 119,346 122,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M122,346 C124,346 124,340 123,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M123,340 C122,340 122,346 124,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M124,346 C127,346 127,340 126,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M126,340 C124,340 124,346 127,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="127" y1="346" x2="129" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="117" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="115" y1="353" x2="120" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="115" y1="350" x2="120" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M117 350 L117 347 L117 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M117 353 L117 354 L117 355 L117 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M116 357 L119 357 L117 359 L116 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="117" y1="346" x2="115" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M115 343 L115 348 L109 348 L103 348 L98 348 L98 343 L103 343 L109 343 L115 343 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="98" y1="346" x2="95" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M196 346 L195 346 L194 347 L194 346 L193 344 L192 346 L192 347 L191 346 L190 344 L189 346 L189 347 L188 346 L187 344 L187 346 L185 346 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="185" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="192" y1="337" x2="192" y2="331" style="stroke:#000000;stroke-width:3" />
+    <line x1="189" y1="337" x2="189" y2="331" style="stroke:#000000;stroke-width:3" />
+	<path d = "M189 334 L187 334 L185 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M192 334 L194 334 L195 334 L196 334 " stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="189" y1="354" x2="189" y2="360" style="stroke:#000000;stroke-width:3" />
+    <line x1="192" y1="354" x2="192" y2="360" style="stroke:#000000;stroke-width:3" />
+	<path d = "M192 357 L195 357 L196 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M189 357 L188 357 L187 357 L185 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M187 357 L185 357 L185 346 L185 334 L188 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M194 334 L196 334 L196 346 L196 357 L194 357 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="196" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="196" y1="346" x2="198" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M198,346 C201,346 201,340 199,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M199,340 C198,340 198,346 201,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M201,346 C204,346 204,340 202,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M202,340 C201,340 201,346 204,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M204,346 C206,346 206,340 205,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M205,340 C204,340 204,346 206,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="206" y1="346" x2="208" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="208" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="205" y1="353" x2="211" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="205" y1="350" x2="211" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M208 350 L208 347 L208 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M208 353 L208 354 L208 355 L208 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M206 357 L209 357 L208 359 L206 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="174" y1="346" x2="175" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M175,346 C178,346 178,340 177,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M177,340 C175,340 175,346 178,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M178,346 C181,346 181,340 180,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M180,340 C178,340 178,346 181,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M181,346 C184,346 184,340 182,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M182,340 C181,340 181,346 184,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="184" y1="346" x2="185" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="174" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="171" y1="353" x2="177" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="171" y1="350" x2="177" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M174 350 L174 347 L174 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M174 353 L174 354 L174 355 L174 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M172 357 L175 357 L174 359 L172 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="174" y1="346" x2="171" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M171 343 L171 348 L165 348 L160 348 L154 348 L154 343 L160 343 L165 343 L171 343 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="154" y1="346" x2="151" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M253 346 L252 346 L251 347 L250 346 L249 344 L249 346 L248 347 L247 346 L247 344 L246 346 L245 347 L245 346 L244 344 L243 346 L242 346 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="242" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="249" y1="337" x2="249" y2="331" style="stroke:#000000;stroke-width:3" />
+    <line x1="246" y1="337" x2="246" y2="331" style="stroke:#000000;stroke-width:3" />
+	<path d = "M246 334 L243 334 L242 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M249 334 L250 334 L252 334 L253 334 " stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="246" y1="354" x2="246" y2="360" style="stroke:#000000;stroke-width:3" />
+    <line x1="249" y1="354" x2="249" y2="360" style="stroke:#000000;stroke-width:3" />
+	<path d = "M249 357 L252 357 L253 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M246 357 L245 357 L243 357 L242 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M243 357 L242 357 L242 346 L242 334 L245 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M250 334 L253 334 L253 346 L253 357 L250 357 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="253" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="253" y1="346" x2="254" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M254,346 C257,346 257,340 256,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M256,340 C254,340 254,346 257,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M257,346 C260,346 260,340 259,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M259,340 C257,340 257,346 260,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M260,346 C263,346 263,340 261,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M261,340 C260,340 260,346 263,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="263" y1="346" x2="264" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="264" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="261" y1="353" x2="267" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="261" y1="350" x2="267" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M264 350 L264 347 L264 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M264 353 L264 354 L264 355 L264 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M263 357 L266 357 L264 359 L263 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="230" y1="346" x2="232" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M232,346 C235,346 235,340 233,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M233,340 C232,340 232,346 235,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M235,346 C237,346 237,340 236,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M236,340 C235,340 235,346 237,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M237,346 C240,346 240,340 239,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M239,340 C237,340 237,346 240,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="240" y1="346" x2="242" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="230" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="228" y1="353" x2="233" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="228" y1="350" x2="233" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M230 350 L230 347 L230 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M230 353 L230 354 L230 355 L230 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M229 357 L232 357 L230 359 L229 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="230" y1="346" x2="228" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M228 343 L228 348 L222 348 L216 348 L211 348 L211 343 L216 343 L222 343 L228 343 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="211" y1="346" x2="208" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M310 346 L308 346 L307 347 L307 346 L306 344 L305 346 L305 347 L304 346 L303 344 L302 346 L302 347 L301 346 L300 344 L300 346 L298 346 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="298" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="305" y1="337" x2="305" y2="331" style="stroke:#000000;stroke-width:3" />
+    <line x1="302" y1="337" x2="302" y2="331" style="stroke:#000000;stroke-width:3" />
+	<path d = "M302 334 L300 334 L298 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M305 334 L307 334 L308 334 L310 334 " stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="302" y1="354" x2="302" y2="360" style="stroke:#000000;stroke-width:3" />
+    <line x1="305" y1="354" x2="305" y2="360" style="stroke:#000000;stroke-width:3" />
+	<path d = "M305 357 L308 357 L310 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M302 357 L301 357 L300 357 L298 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M300 357 L298 357 L298 346 L298 334 L301 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M307 334 L310 334 L310 346 L310 357 L307 357 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="310" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="310" y1="346" x2="311" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M311,346 C314,346 314,340 312,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M312,340 C311,340 311,346 314,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M314,346 C317,346 317,340 315,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M315,340 C314,340 314,346 317,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M317,346 C319,346 319,340 318,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M318,340 C317,340 317,346 319,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="319" y1="346" x2="321" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="321" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="318" y1="353" x2="324" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="318" y1="350" x2="324" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M321 350 L321 347 L321 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M321 353 L321 354 L321 355 L321 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M319 357 L322 357 L321 359 L319 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="287" y1="346" x2="288" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M288,346 C291,346 291,340 290,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M290,340 C288,340 288,346 291,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M291,346 C294,346 294,340 293,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M293,340 C291,340 291,346 294,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M294,346 C297,346 297,340 295,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M295,340 C294,340 294,346 297,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="297" y1="346" x2="298" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="287" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="284" y1="353" x2="290" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="284" y1="350" x2="290" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M287 350 L287 347 L287 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M287 353 L287 354 L287 355 L287 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M285 357 L288 357 L287 359 L285 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="287" y1="346" x2="284" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M284 343 L284 348 L278 348 L273 348 L267 348 L267 343 L273 343 L278 343 L284 343 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="267" y1="346" x2="264" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M366 346 L365 346 L364 347 L363 346 L362 344 L362 346 L361 347 L360 346 L360 344 L359 346 L358 347 L358 346 L357 344 L356 346 L355 346 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="355" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="362" y1="337" x2="362" y2="331" style="stroke:#000000;stroke-width:3" />
+    <line x1="359" y1="337" x2="359" y2="331" style="stroke:#000000;stroke-width:3" />
+	<path d = "M359 334 L356 334 L355 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M362 334 L363 334 L365 334 L366 334 " stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="359" y1="354" x2="359" y2="360" style="stroke:#000000;stroke-width:3" />
+    <line x1="362" y1="354" x2="362" y2="360" style="stroke:#000000;stroke-width:3" />
+	<path d = "M362 357 L365 357 L366 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M359 357 L358 357 L356 357 L355 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M356 357 L355 357 L355 346 L355 334 L358 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M363 334 L366 334 L366 346 L366 357 L363 357 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="366" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="366" y1="346" x2="367" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M367,346 C370,346 370,340 369,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M369,340 C367,340 367,346 370,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M370,346 C373,346 373,340 372,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M372,340 C370,340 370,346 373,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M373,346 C376,346 376,340 374,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M374,340 C373,340 373,346 376,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="376" y1="346" x2="377" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="377" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="374" y1="353" x2="380" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="374" y1="350" x2="380" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M377 350 L377 347 L377 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M377 353 L377 354 L377 355 L377 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M376 357 L379 357 L377 359 L376 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="343" y1="346" x2="345" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M345,346 C348,346 348,340 346,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M346,340 C345,340 345,346 348,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M348,346 C350,346 350,340 349,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M349,340 C348,340 348,346 350,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M350,346 C353,346 353,340 352,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M352,340 C350,340 350,346 353,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="353" y1="346" x2="355" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="343" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="341" y1="353" x2="346" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="341" y1="350" x2="346" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M343 350 L343 347 L343 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M343 353 L343 354 L343 355 L343 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M342 357 L345 357 L343 359 L342 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="343" y1="346" x2="341" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M341 343 L341 348 L335 348 L329 348 L324 348 L324 343 L329 343 L335 343 L341 343 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="324" y1="346" x2="321" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M423 346 L421 346 L420 347 L420 346 L419 344 L418 346 L418 347 L417 346 L416 344 L415 346 L415 347 L414 346 L413 344 L413 346 L411 346 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="411" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="418" y1="337" x2="418" y2="331" style="stroke:#000000;stroke-width:3" />
+    <line x1="415" y1="337" x2="415" y2="331" style="stroke:#000000;stroke-width:3" />
+	<path d = "M415 334 L413 334 L411 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M418 334 L420 334 L421 334 L423 334 " stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="415" y1="354" x2="415" y2="360" style="stroke:#000000;stroke-width:3" />
+    <line x1="418" y1="354" x2="418" y2="360" style="stroke:#000000;stroke-width:3" />
+	<path d = "M418 357 L421 357 L423 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M415 357 L414 357 L413 357 L411 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M413 357 L411 357 L411 346 L411 334 L414 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M420 334 L423 334 L423 346 L423 357 L420 357 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="423" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="423" y1="346" x2="424" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M424,346 C427,346 427,340 425,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M425,340 C424,340 424,346 427,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M427,346 C430,346 430,340 428,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M428,340 C427,340 427,346 430,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M430,346 C432,346 432,340 431,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M431,340 C430,340 430,346 432,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="432" y1="346" x2="434" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="434" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="431" y1="353" x2="437" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="431" y1="350" x2="437" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M434 350 L434 347 L434 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M434 353 L434 354 L434 355 L434 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M432 357 L435 357 L434 359 L432 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="400" y1="346" x2="401" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M401,346 C404,346 404,340 403,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M403,340 C401,340 401,346 404,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M404,346 C407,346 407,340 406,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M406,340 C404,340 404,346 407,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M407,346 C410,346 410,340 408,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M408,340 C407,340 407,346 410,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="410" y1="346" x2="411" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="400" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="397" y1="353" x2="403" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="397" y1="350" x2="403" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M400 350 L400 347 L400 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M400 353 L400 354 L400 355 L400 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M399 357 L401 357 L400 359 L399 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="400" y1="346" x2="397" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M397 343 L397 348 L391 348 L386 348 L380 348 L380 343 L386 343 L391 343 L397 343 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="380" y1="346" x2="377" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M479 346 L478 346 L477 347 L476 346 L475 344 L475 346 L474 347 L473 346 L473 344 L472 346 L471 347 L471 346 L470 344 L469 346 L468 346 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="468" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="475" y1="337" x2="475" y2="331" style="stroke:#000000;stroke-width:3" />
+    <line x1="472" y1="337" x2="472" y2="331" style="stroke:#000000;stroke-width:3" />
+	<path d = "M472 334 L469 334 L468 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M475 334 L476 334 L478 334 L479 334 " stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="472" y1="354" x2="472" y2="360" style="stroke:#000000;stroke-width:3" />
+    <line x1="475" y1="354" x2="475" y2="360" style="stroke:#000000;stroke-width:3" />
+	<path d = "M475 357 L478 357 L479 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M472 357 L471 357 L469 357 L468 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M469 357 L468 357 L468 346 L468 334 L471 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M476 334 L479 334 L479 346 L479 357 L476 357 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="479" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="479" y1="346" x2="480" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M480,346 C483,346 483,340 482,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M482,340 C480,340 480,346 483,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M483,346 C486,346 486,340 485,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M485,340 C483,340 483,346 486,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M486,346 C489,346 489,340 488,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M488,340 C486,340 486,346 489,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="489" y1="346" x2="490" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="490" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="488" y1="353" x2="493" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="488" y1="350" x2="493" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M490 350 L490 347 L490 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M490 353 L490 354 L490 355 L490 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M489 357 L492 357 L490 359 L489 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="456" y1="346" x2="458" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M458,346 C461,346 461,340 459,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M459,340 C458,340 458,346 461,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M461,346 C463,346 463,340 462,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M462,340 C461,340 461,346 463,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M463,346 C466,346 466,340 465,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M465,340 C463,340 463,346 466,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="466" y1="346" x2="468" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="456" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="454" y1="353" x2="459" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="454" y1="350" x2="459" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M456 350 L456 347 L456 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M456 353 L456 354 L456 355 L456 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M455 357 L458 357 L456 359 L455 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="456" y1="346" x2="454" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M454 343 L454 348 L448 348 L442 348 L437 348 L437 343 L442 343 L448 343 L454 343 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="437" y1="346" x2="434" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M536 346 L534 346 L533 347 L533 346 L532 344 L531 346 L531 347 L530 346 L529 344 L528 346 L528 347 L527 346 L526 344 L526 346 L524 346 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="524" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="531" y1="337" x2="531" y2="331" style="stroke:#000000;stroke-width:3" />
+    <line x1="528" y1="337" x2="528" y2="331" style="stroke:#000000;stroke-width:3" />
+	<path d = "M528 334 L526 334 L524 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M531 334 L533 334 L534 334 L536 334 " stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="528" y1="354" x2="528" y2="360" style="stroke:#000000;stroke-width:3" />
+    <line x1="531" y1="354" x2="531" y2="360" style="stroke:#000000;stroke-width:3" />
+	<path d = "M531 357 L534 357 L536 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M528 357 L527 357 L526 357 L524 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M526 357 L524 357 L524 346 L524 334 L527 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M533 334 L536 334 L536 346 L536 357 L533 357 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="536" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="536" y1="346" x2="537" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M537,346 C540,346 540,340 538,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M538,340 C537,340 537,346 540,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M540,346 C543,346 543,340 541,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M541,340 C540,340 540,346 543,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M543,346 C545,346 545,340 544,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M544,340 C543,340 543,346 545,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="545" y1="346" x2="547" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="547" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="544" y1="353" x2="550" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="544" y1="350" x2="550" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M547 350 L547 347 L547 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M547 353 L547 354 L547 355 L547 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M545 357 L548 357 L547 359 L545 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="513" y1="346" x2="514" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M514,346 C517,346 517,340 516,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M516,340 C514,340 514,346 517,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M517,346 C520,346 520,340 519,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M519,340 C517,340 517,346 520,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M520,346 C523,346 523,340 521,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M521,340 C520,340 520,346 523,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="523" y1="346" x2="524" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="513" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="510" y1="353" x2="516" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="510" y1="350" x2="516" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M513 350 L513 347 L513 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M513 353 L513 354 L513 355 L513 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M512 357 L514 357 L513 359 L512 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="513" y1="346" x2="510" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M510 343 L510 348 L504 348 L499 348 L493 348 L493 343 L499 343 L504 343 L510 343 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="493" y1="346" x2="490" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M592 346 L591 346 L590 347 L589 346 L589 344 L588 346 L587 347 L586 346 L586 344 L585 346 L584 347 L584 346 L583 344 L582 346 L581 346 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="581" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="588" y1="337" x2="588" y2="331" style="stroke:#000000;stroke-width:3" />
+    <line x1="585" y1="337" x2="585" y2="331" style="stroke:#000000;stroke-width:3" />
+	<path d = "M585 334 L582 334 L581 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M588 334 L589 334 L591 334 L592 334 " stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="585" y1="354" x2="585" y2="360" style="stroke:#000000;stroke-width:3" />
+    <line x1="588" y1="354" x2="588" y2="360" style="stroke:#000000;stroke-width:3" />
+	<path d = "M588 357 L591 357 L592 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M585 357 L584 357 L582 357 L581 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M582 357 L581 357 L581 346 L581 334 L584 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M589 334 L592 334 L592 346 L592 357 L589 357 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="592" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="592" y1="346" x2="593" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M593,346 C596,346 596,340 595,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M595,340 C593,340 593,346 596,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M596,346 C599,346 599,340 598,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M598,340 C596,340 596,346 599,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M599,346 C602,346 602,340 601,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M601,340 C599,340 599,346 602,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="602" y1="346" x2="603" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="603" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="601" y1="353" x2="606" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="601" y1="350" x2="606" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M603 350 L603 347 L603 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M603 353 L603 354 L603 355 L603 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M602 357 L605 357 L603 359 L602 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="569" y1="346" x2="571" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M571,346 C574,346 574,340 572,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M572,340 C571,340 571,346 574,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M574,346 C577,346 577,340 575,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M575,340 C574,340 574,346 577,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M577,346 C579,346 579,340 578,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M578,340 C577,340 577,346 579,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="579" y1="346" x2="581" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="569" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="567" y1="353" x2="572" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="567" y1="350" x2="572" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M569 350 L569 347 L569 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M569 353 L569 354 L569 355 L569 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M568 357 L571 357 L569 359 L568 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="569" y1="346" x2="567" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M567 343 L567 348 L561 348 L555 348 L550 348 L550 343 L555 343 L561 343 L567 343 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="550" y1="346" x2="547" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M649 346 L647 346 L646 347 L646 346 L645 344 L644 346 L644 347 L643 346 L642 344 L641 346 L641 347 L640 346 L639 344 L639 346 L637 346 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="637" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="644" y1="337" x2="644" y2="331" style="stroke:#000000;stroke-width:3" />
+    <line x1="641" y1="337" x2="641" y2="331" style="stroke:#000000;stroke-width:3" />
+	<path d = "M641 334 L639 334 L637 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M644 334 L646 334 L647 334 L649 334 " stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="641" y1="354" x2="641" y2="360" style="stroke:#000000;stroke-width:3" />
+    <line x1="644" y1="354" x2="644" y2="360" style="stroke:#000000;stroke-width:3" />
+	<path d = "M644 357 L647 357 L649 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M641 357 L640 357 L639 357 L637 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M639 357 L637 357 L637 346 L637 334 L640 334 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M646 334 L649 334 L649 346 L649 357 L646 357 " stroke = "#000000" stroke-width = "3" fill = "none" />    <circle cx="649" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="649" y1="346" x2="650" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M650,346 C653,346 653,340 651,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M651,340 C650,340 650,346 653,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M653,346 C656,346 656,340 654,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M654,340 C653,340 653,346 656,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M656,346 C658,346 658,340 657,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M657,340 C656,340 656,346 658,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="658" y1="346" x2="660" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="660" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="657" y1="353" x2="663" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="657" y1="350" x2="663" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M660 350 L660 347 L660 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M660 353 L660 354 L660 355 L660 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M658 357 L661 357 L660 359 L658 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="626" y1="346" x2="627" y2="346" style="stroke:#000000;stroke-width:3" />
+<path    d = "M627,346 C630,346 630,340 629,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M629,340 C627,340 627,346 630,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M630,346 C633,346 633,340 632,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M632,340 C630,340 630,346 633,346" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M633,346 C636,346 636,340 634,340" fill = "none" stroke-width = "3" stroke = "#000000" /><path    d = "M634,340 C633,340 633,346 636,346" fill = "none" stroke-width = "3" stroke = "#000000" />    <line x1="636" y1="346" x2="637" y2="346" style="stroke:#000000;stroke-width:3" />
+    <circle cx="626" cy = "346" r = "0.7063545203707297" stroke = "#000000" stroke-width = "3" fill = "#000000" />
+    <line x1="623" y1="353" x2="629" y2="353" style="stroke:#000000;stroke-width:3" />
+    <line x1="623" y1="350" x2="629" y2="350" style="stroke:#000000;stroke-width:3" />
+	<path d = "M626 350 L626 347 L626 346 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M626 353 L626 354 L626 355 L626 357 " stroke = "#000000" stroke-width = "3" fill = "none" />	<path d = "M625 357 L627 357 L626 359 L625 357 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="626" y1="346" x2="623" y2="346" style="stroke:#000000;stroke-width:3" />
+	<path d = "M623 343 L623 348 L617 348 L612 348 L606 348 L606 343 L612 343 L617 343 L623 343 Z" stroke = "#000000" stroke-width = "3" fill = "none" />    <line x1="606" y1="346" x2="603" y2="346" style="stroke:#000000;stroke-width:3" />
+</svg>
