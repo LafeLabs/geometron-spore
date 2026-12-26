@@ -28,7 +28,7 @@ function setup() {
             mainGVM.canvas.height = mainGVM.canvas.width;
             mainGVM.canvas.x0 = 0.5 * mainGVM.canvas.width; 
             mainGVM.canvas.y0 = 0.5 * mainGVM.canvas.height;
-            mainGVM.canvas.unit = 0.1 * mainGVM.canvas.width; 
+            mainGVM.canvas.unit = 0.13 * mainGVM.canvas.width; 
             mainGVM.style.line0 = 3;
             mainGVM.hypercube = JSON.parse(rawJSON);
             
