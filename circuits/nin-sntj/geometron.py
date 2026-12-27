@@ -1,607 +1,438 @@
-import copy
 import json
 import math
-from dataclasses import dataclass, field
-from pathlib import Path
-
+import os
 import matplotlib.patches as patches
-import matplotlib.pyplot as pyplot
-from matplotlib.path import Path as MatplotlibPath
+import matplotlib.pyplot as plt
+from matplotlib.path import Path
 
-
-@dataclass
-class BezierState:
-    control_x1: float = 0.0
-    control_y1: float = 0.0
-    control_x2: float = 0.0
-    control_y2: float = 0.0
-    end_x: float = 0.0
-    end_y: float = 0.0
-
-
-@dataclass
-class Cursor:
-    x: float = 100.0
-    y: float = 100.0
-    r: float = 100.0
-    word: str = ""
-    theta: float = -math.pi / 2
-    theta_step: float = math.pi / 2
-    scale_factor: float = 2.0
-    font: str = "Arial"
-    bezier: BezierState = field(default_factory=BezierState)
-
-
-@dataclass
-class CanvasConfig:
-    width: float = 200.0
-    height: float = 200.0
-    unit: float = 100.0
-    x0: float = 100.0
-    y0: float = 100.0
-    theta0: float = -math.pi / 2
-    view_step: float = 50.0
-
-
-@dataclass
-class StylePalette:
-    colors: list = field(
-        default_factory=lambda: [
-            "black", "black", "red", "orange",
-            "yellow", "green", "blue", "purple",
-        ]
-    )
-    fills: list = field(
-        default_factory=lambda: [
-            "black", "black", "red", "orange",
-            "yellow", "green", "blue", "purple",
-        ]
-    )
-    lines: list = field(
-        default_factory=lambda: [2.0, 6.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
-    )
-    stroke_style: str = "black"
-    fill_style: str = "black"
-    line_width: float = 2.0
-
-    def select_slot(self, index):
-        self.stroke_style = self.colors[index]
-        self.fill_style = self.fills[index]
-        self.line_width = self.lines[index]
-
-
-class MatplotlibRenderer:
-    def __init__(self, axes, canvas, style):
-        self.axes = axes
-        self.canvas = canvas
-        self.style = style
-        self.path_vertices = []
-        self.path_codes = []
-
-    def setup_axes(self):
-        self.axes.clear()
-        self.axes.set_xlim(0, self.canvas.width)
-        self.axes.set_ylim(self.canvas.height, 0)
-        self.axes.set_aspect("equal", adjustable="box")
-        self.axes.axis("off")
-
-    def draw_dot(self, x, y):
-        circle = patches.Circle(
-            (x, y),
-            radius=self.style.line_width,
-            edgecolor=self.style.stroke_style,
-            facecolor=self.style.stroke_style,
-            linewidth=self.style.line_width,
-        )
-        self.axes.add_patch(circle)
-
-    def draw_circle(self, x, y, radius, filled=False):
-        circle = patches.Circle(
-            (x, y),
-            radius=radius,
-            edgecolor=self.style.stroke_style,
-            facecolor=self.style.fill_style if filled else "none",
-            linewidth=self.style.line_width,
-        )
-        self.axes.add_patch(circle)
-
-    def draw_line(self, start_x, start_y, end_x, end_y):
-        self.axes.plot(
-            [start_x, end_x],
-            [start_y, end_y],
-            color=self.style.stroke_style,
-            linewidth=self.style.line_width,
-            solid_capstyle="round",
-        )
-
-    def draw_arc(self, x, y, radius, theta, theta_step):
-        arc = patches.Arc(
-            (x, y),
-            width=2 * radius,
-            height=2 * radius,
-            angle=0.0,
-            theta1=math.degrees(theta - theta_step),
-            theta2=math.degrees(theta + theta_step),
-            edgecolor=self.style.stroke_style,
-            linewidth=self.style.line_width,
-        )
-        self.axes.add_patch(arc)
-
-    def begin_path(self, x, y):
-        self.path_vertices = [(x, y)]
-        self.path_codes = [MatplotlibPath.MOVETO]
-
-    def line_to(self, x, y):
-        if not self.path_vertices:
-            self.begin_path(x, y)
-            return
-        self.path_vertices.append((x, y))
-        self.path_codes.append(MatplotlibPath.LINETO)
-
-    def end_path(self, closed=False, filled=False):
-        if not self.path_vertices:
-            return
-        if closed:
-            self.path_vertices.append(self.path_vertices[0])
-            self.path_codes.append(MatplotlibPath.CLOSEPOLY)
-
-        path = MatplotlibPath(self.path_vertices, self.path_codes)
-        patch = patches.PathPatch(
-            path,
-            edgecolor=self.style.stroke_style,
-            facecolor=self.style.fill_style if filled else "none",
-            linewidth=self.style.line_width,
-        )
-        self.axes.add_patch(patch)
-        self.path_vertices = []
-        self.path_codes = []
-
-    def draw_cubic_bezier(self, start_x, start_y, bezier):
-        vertices = [
-            (start_x, start_y),
-            (bezier.control_x1, bezier.control_y1),
-            (bezier.control_x2, bezier.control_y2),
-            (bezier.end_x, bezier.end_y),
-        ]
-        codes = [
-            MatplotlibPath.MOVETO,
-            MatplotlibPath.CURVE4,
-            MatplotlibPath.CURVE4,
-            MatplotlibPath.CURVE4,
-        ]
-        patch = patches.PathPatch(
-            MatplotlibPath(vertices, codes),
-            edgecolor=self.style.stroke_style,
-            facecolor="none",
-            linewidth=self.style.line_width,
-        )
-        self.axes.add_patch(patch)
-
-    def draw_text(self, cursor, theta0):
-        if not cursor.word:
-            return
-        angle_degrees = -math.degrees(cursor.theta - theta0)
-        self.axes.text(
-            cursor.x,
-            cursor.y,
-            cursor.word,
-            color=self.style.stroke_style,
-            fontsize=cursor.r,
-            fontfamily=cursor.font,
-            rotation=angle_degrees,
-            rotation_mode="anchor",
-            horizontalalignment="left",
-            verticalalignment="baseline",
-        )
-
-
-class Geometron:
-    CURSOR_MARKER = 0o207
-    DO_NOTHING = 0o177
-
-    def __init__(self, hypercube_size=1024):
-        self.action = self.DO_NOTHING
+class GVM:  # Geometron Virtual Machine
+    def __init__(self):
+        self.action = 0o177
         self.address = 0o220
         self.glyph = []
         self.cursor_stack = []
-        self.hypercube = [[self.DO_NOTHING] for _ in range(hypercube_size)]
+        self.hypercube = [[0o177] for _ in range(1024)]
 
-        self.canvas = CanvasConfig()
-        self.cursor = Cursor()
-        self.style = StylePalette()
+        self.width = 200
+        self.height = 200
+        self.unit = 100
+        self.x0 = 100
+        self.y0 = 100
+        self.theta0 = -math.pi / 2
+        self.view_step = 50
+        self.figure_size = (4, 4)
+        self.border = True
+
+        self.x = 100
+        self.y = 100
+        self.r = 100
+        self.word = ""
+        self.theta = -math.pi / 2
+        self.theta_step = math.pi / 2
+        self.scale_factor = 2
+        self.font = "Arial"
+        self.bezier = {
+            "control_x1": 0,
+            "control_y1": 0,
+            "control_x2": 0,
+            "control_y2": 0,
+            "end_x": 0,
+            "end_y": 0,
+        }
+
+        self.colors = ["black", "black", "red", "orange", "yellow", "green", "blue", "purple"]
+        self.fills = ["black", "black", "red", "orange", "yellow", "green", "blue", "purple"]
+        self.lines = [2, 6, 2, 2, 2, 2, 2, 2]
+        self.stroke_color = "black"
+        self.fill_color = "black"
+        self.line_width = 2
+
         self.keyboard_mode = 0
-        self.mouse = {"x": 0.0, "y": 0.0, "z": 0.0}
+        self.mouse = {"x": 0, "y": 0, "z": 0}
+        self.path_vertices = []
+        self.path_codes = []
 
-        self.renderer = None
-        self.bezier_start = (0.0, 0.0)
+    def save_hypercube(self, filename="hypercube.json"):
+        with open(filename, "w", encoding="utf-8") as file:
+            json.dump(self.hypercube, file, indent=4)
 
-    def clean_slot(self, slot):
-        if not slot:
-            return []
-        return [int(action) for action in slot if action is not None]
-
-    def clean_hypercube(self):
-        self.hypercube = [self.clean_slot(slot) for slot in self.hypercube]
-        self.glyph = self.clean_slot(self.glyph)
-        return self
-
-    def load_hypercube(self, data):
+    def load_hypercube(self, source="hypercube.json"):
+        if isinstance(source, str):
+            with open(source, "r", encoding="utf-8") as file:
+                data = json.load(file)
+        else:
+            data = source
         for index, slot in enumerate(data):
-            cleaned = self.clean_slot(slot)
-            if index >= len(self.hypercube):
-                self.hypercube.append(cleaned)
-            else:
-                self.hypercube[index] = cleaned
-        self.select_address(self.address)
+            self.hypercube[index] = [code for code in slot if code is not None]
         return self
 
-    @classmethod
-    def from_json_file(cls, file_path="hypercube.json"):
-        raw_data = json.loads(Path(file_path).read_text(encoding="utf-8"))
-        machine = cls(hypercube_size=max(1024, len(raw_data)))
-        return machine.load_hypercube(raw_data)
-
-    def save_hypercube(self, file_path="hypercube.json"):
-        self.clean_hypercube()
-        output_path = Path(file_path)
-        output_path.write_text(json.dumps(self.hypercube, indent=4) + "\n", encoding="utf-8")
-        return output_path
-
-    def select_address(self, address):
-        self.address = address
-        cleaned = [
-            action for action in self.clean_slot(self.hypercube[self.address])
-            if action != self.CURSOR_MARKER
-        ]
-        self.glyph = cleaned + [self.CURSOR_MARKER]
-        return self
-
-    def sync_to_hypercube(self):
-        self.hypercube[self.address] = [
-            action for action in self.glyph
-            if action is not None and action != self.CURSOR_MARKER
-        ]
-
-    def insert_action(self, action):
-        if self.CURSOR_MARKER not in self.glyph:
-            self.glyph.append(self.CURSOR_MARKER)
-        marker_index = self.glyph.index(self.CURSOR_MARKER)
-        self.glyph.insert(marker_index, action)
-        self.sync_to_hypercube()
-        return self
+    def import_shape_stack(self, shape_stack):
+        for entry in shape_stack:
+            if len(entry) > 1:
+                address_text, actions_text = entry.split(":", 1)
+                address = int(address_text, 8)
+                self.hypercube[address] = [
+                    int(code, 8) for code in actions_text.split(",") if len(code) > 1
+                ]
 
     def reset_cursor(self):
-        self.cursor = Cursor(
-            x=self.canvas.x0,
-            y=self.canvas.y0,
-            r=self.canvas.unit,
-            word="",
-            theta=self.canvas.theta0,
-            theta_step=math.pi / 2,
-            scale_factor=2.0,
-            font=self.cursor.font,
-        )
+        self.x = self.x0
+        self.y = self.y0
+        self.r = self.unit
+        self.theta = self.theta0
+        self.scale_factor = 2
+        self.theta_step = math.pi / 2
+        self.word = ""
         self.cursor_stack = []
-        self.style.select_slot(0)
+        self.stroke_color = self.colors[0]
+        self.fill_color = self.fills[0]
+        self.line_width = self.lines[0]
+        self.path_vertices = []
+        self.path_codes = []
+
+    def setup_axes(self, axes=None):
+        if axes is None:
+            figure, axes = plt.subplots(figsize=self.figure_size)
+        else:
+            figure = axes.figure
+        axes.clear()
+        axes.set_xlim(0, self.width)
+        axes.set_ylim(self.height, 0)
+        axes.set_aspect("equal", adjustable="box")
+        axes.set_xticks([])
+        axes.set_yticks([])
+        for spine in axes.spines.values():
+            spine.set_visible(self.border)
+            spine.set_edgecolor("black")
+            spine.set_linewidth(1)
+        return figure, axes
+
+    def draw_glyph(self, axes=None):
+        self.reset_cursor()
+        figure, axes = self.setup_axes(axes)
+        for code in self.glyph:
+            if code is not None:
+                self.geometron_action(axes, code)
+        return figure, axes
+
+    def spell_glyph(self, axes=None):
+        self.x0 = 30
+        self.y0 = 50 + self.unit
+        self.lines[0] = 2
+        self.reset_cursor()
+        figure, axes = self.setup_axes(axes)
+        for code in self.glyph:
+            if code is None:
+                continue
+            self.geometron_action(axes, code + 0o1000 if code < 0o1000 else code)
+            if self.x > self.width - self.unit - 10:
+                self.x = 10
+                self.y += self.unit + 10
+        return figure, axes
 
     def root_magic(self, action):
         match action:
             case 0o10:
-                new_glyph = []
-                for item in self.glyph:
-                    if item != self.CURSOR_MARKER:
-                        new_glyph.append(item)
+                updated = []
+                for code in self.glyph:
+                    if code != 0o207:
+                        updated.append(code)
                     else:
-                        if new_glyph:
-                            new_glyph.pop()
-                        new_glyph.append(self.CURSOR_MARKER)
-                self.glyph = new_glyph
-                self.sync_to_hypercube()
-
+                        if updated:
+                            updated.pop()
+                        updated.append(0o207)
+                self.glyph = updated
             case 0o11:
-                self.glyph = [self.CURSOR_MARKER]
-                self.cursor.word = ""
-                self.sync_to_hypercube()
-
+                self.glyph = [0o207]
+                self.word = ""
             case 0o12:
                 self.keyboard_mode = (self.keyboard_mode + 1) % 3
-
             case 0o20:
-                if self.glyph and self.glyph[0] == self.CURSOR_MARKER:
-                    self.glyph = [item for item in self.glyph if item != self.CURSOR_MARKER]
-                    self.glyph.append(self.CURSOR_MARKER)
+                if self.glyph and self.glyph[0] == 0o207:
+                    self.glyph = [code for code in self.glyph if code != 0o207] + [0o207]
                 else:
-                    new_glyph = []
-                    for item in self.glyph:
-                        if item != self.CURSOR_MARKER:
-                            new_glyph.append(item)
+                    updated = []
+                    for code in self.glyph:
+                        if code != 0o207:
+                            updated.append(code)
                         else:
-                            previous_item = new_glyph.pop()
-                            new_glyph.append(self.CURSOR_MARKER)
-                            new_glyph.append(previous_item)
-                    self.glyph = new_glyph
-                self.sync_to_hypercube()
-
+                            previous = updated.pop()
+                            updated.extend([0o207, previous])
+                    self.glyph = updated
             case 0o21:
-                if self.glyph and self.glyph[-1] == self.CURSOR_MARKER:
-                    self.glyph = [item for item in self.glyph if item != self.CURSOR_MARKER]
-                    self.glyph.insert(0, self.CURSOR_MARKER)
+                if self.glyph and self.glyph[-1] == 0o207:
+                    self.glyph = [0o207] + [code for code in self.glyph if code != 0o207]
                 else:
-                    new_glyph = []
+                    updated = []
                     index = 0
                     while index < len(self.glyph):
-                        item = self.glyph[index]
-                        if item != self.CURSOR_MARKER:
-                            new_glyph.append(item)
+                        if self.glyph[index] != 0o207:
+                            updated.append(self.glyph[index])
                         else:
                             if index + 1 < len(self.glyph):
-                                new_glyph.append(self.glyph[index + 1])
+                                updated.append(self.glyph[index + 1])
                                 index += 1
-                            new_glyph.append(self.CURSOR_MARKER)
+                            updated.append(0o207)
                         index += 1
-                    self.glyph = new_glyph
-                self.sync_to_hypercube()
-
+                    self.glyph = updated
             case 0o22:
-                next_address = 0o220 if self.address == 0o277 else self.address + 1
-                self.select_address(next_address)
-
+                self.address = 0o220 if self.address == 0o277 else self.address + 1
+                self.glyph = [code for code in self.hypercube[self.address] if code != 0o207] + [0o207]
             case 0o23:
                 if self.address == 0o220:
                     for index in range(0o277, 0o217, -1):
                         if len(self.hypercube[index]) > 0:
-                            self.select_address(index)
+                            self.address = index
                             break
                 else:
-                    self.select_address(self.address - 1)
-
+                    self.address -= 1
+                self.glyph = [code for code in self.hypercube[self.address] if code != 0o207] + [0o207]
             case 0o24:
-                next_address = self.address + 0o1000 if self.address < 0o1000 else self.address - 0o1000
-                self.select_address(next_address)
-
+                self.address = self.address + 0o1000 if self.address < 0o1000 else self.address - 0o1000
+                self.glyph = [code for code in self.hypercube[self.address] if code != 0o207] + [0o207]
             case 0o30:
-                self.canvas.y0 -= self.canvas.view_step
-
+                self.y0 -= self.view_step
             case 0o31:
-                self.canvas.y0 += self.canvas.view_step
-
+                self.y0 += self.view_step
             case 0o32:
-                self.canvas.x0 -= self.canvas.view_step
-
+                self.x0 -= self.view_step
             case 0o33:
-                self.canvas.x0 += self.canvas.view_step
-
+                self.x0 += self.view_step
             case 0o34:
-                self.canvas.theta0 -= math.pi / 10
-
+                self.theta0 -= math.pi / 10
             case 0o35:
-                self.canvas.theta0 += math.pi / 10
-
+                self.theta0 += math.pi / 10
             case 0o36:
-                self.canvas.unit /= 1.1
-                self.canvas.x0 = 0.5 * self.canvas.width + (self.canvas.x0 - 0.5 * self.canvas.width) / 1.1
-                self.canvas.y0 = 0.5 * self.canvas.height + (self.canvas.y0 - 0.5 * self.canvas.height) / 1.1
-
+                self.unit /= 1.1
+                self.x0 = 0.5 * self.width + (self.x0 - 0.5 * self.width) / 1.1
+                self.y0 = 0.5 * self.height + (self.y0 - 0.5 * self.height) / 1.1
             case 0o37:
-                self.canvas.unit *= 1.1
-                self.canvas.x0 = 0.5 * self.canvas.width + (self.canvas.x0 - 0.5 * self.canvas.width) / 1.1
-                self.canvas.y0 = 0.5 * self.canvas.height + (self.canvas.y0 - 0.5 * self.canvas.height) / 1.1
+                self.unit *= 1.1
+                self.x0 = 0.5 * self.width + (self.x0 - 0.5 * self.width) / 1.1
+                self.y0 = 0.5 * self.height + (self.y0 - 0.5 * self.height) / 1.1
 
-        return self
-
-    def magic(self, *actions):
-        for action in actions:
-            self.root_magic(action)
-        return self
-
-    def execute_action(self, action):
+    def geometron_action(self, axes, action):
         if action is None:
             return
-
-        if (
-            (0o200 <= action <= 0o277)
-            or (0o500 <= action <= 0o677)
-            or (0o1000 <= action <= 0o1777)
-        ):
+        if (0o200 <= action <= 0o277) or (0o1000 <= action <= 0o1777) or (0o500 <= action <= 0o677):
             for sub_action in self.hypercube[action]:
-                self.execute_action(sub_action)
+                self.geometron_action(axes, sub_action)
             return
-
         if 0o40 <= action < 0o177:
-            self.cursor.word += chr(action)
+            self.word += chr(action)
             return
 
         match action:
             case 0o300:
                 self.reset_cursor()
-
             case 0o304:
-                self.cursor.theta_step = math.pi / 2
+                self.theta_step = math.pi / 2
             case 0o305:
-                self.cursor.theta_step = 2 * math.pi / 5
+                self.theta_step = 2 * math.pi / 5
             case 0o306:
-                self.cursor.theta_step = 2 * math.pi / 6
-
+                self.theta_step = 2 * math.pi / 6
             case 0o310:
-                self.cursor.scale_factor = math.sqrt(2)
+                self.scale_factor = math.sqrt(2)
             case 0o311:
-                self.cursor.scale_factor = (math.sqrt(5) + 1) / 2
+                self.scale_factor = (math.sqrt(5) + 1) / 2
             case 0o312:
-                self.cursor.scale_factor = math.sqrt(3)
+                self.scale_factor = math.sqrt(3)
             case 0o313:
-                self.cursor.scale_factor = 2.0
+                self.scale_factor = 2
             case 0o314:
-                self.cursor.scale_factor = 3.0
+                self.scale_factor = 3
             case 0o315:
-                self.cursor.scale_factor = 1.1755705
+                self.scale_factor = 1.1755705
             case 0o316:
-                self.cursor.scale_factor = 5.0
-
+                self.scale_factor = 5
             case 0o320 | 0o321 | 0o322 | 0o323 | 0o324 | 0o325 | 0o326 | 0o327:
-                self.style.select_slot(action - 0o320)
-
+                index = action - 0o320
+                self.stroke_color = self.colors[index]
+                self.fill_color = self.fills[index]
+                self.line_width = self.lines[index]
             case 0o330:
-                self.cursor.x += self.cursor.r * math.cos(self.cursor.theta)
-                self.cursor.y += self.cursor.r * math.sin(self.cursor.theta)
+                self.x += self.r * math.cos(self.theta)
+                self.y += self.r * math.sin(self.theta)
             case 0o331:
-                self.cursor.x -= self.cursor.r * math.cos(self.cursor.theta)
-                self.cursor.y -= self.cursor.r * math.sin(self.cursor.theta)
+                self.x -= self.r * math.cos(self.theta)
+                self.y -= self.r * math.sin(self.theta)
             case 0o332:
-                angle = self.cursor.theta - self.cursor.theta_step
-                self.cursor.x += self.cursor.r * math.cos(angle)
-                self.cursor.y += self.cursor.r * math.sin(angle)
+                self.x += self.r * math.cos(self.theta - self.theta_step)
+                self.y += self.r * math.sin(self.theta - self.theta_step)
             case 0o333:
-                angle = self.cursor.theta + self.cursor.theta_step
-                self.cursor.x += self.cursor.r * math.cos(angle)
-                self.cursor.y += self.cursor.r * math.sin(angle)
+                self.x += self.r * math.cos(self.theta + self.theta_step)
+                self.y += self.r * math.sin(self.theta + self.theta_step)
             case 0o334:
-                self.cursor.theta -= self.cursor.theta_step
+                self.theta -= self.theta_step
             case 0o335:
-                self.cursor.theta += self.cursor.theta_step
+                self.theta += self.theta_step
             case 0o336:
-                self.cursor.r /= self.cursor.scale_factor
+                self.r /= self.scale_factor
             case 0o337:
-                self.cursor.r *= self.cursor.scale_factor
-
+                self.r *= self.scale_factor
             case 0o340:
-                self.renderer.draw_dot(self.cursor.x, self.cursor.y)
+                axes.add_patch(patches.Circle((self.x, self.y), self.line_width, color=self.stroke_color))
             case 0o341:
-                self.renderer.draw_circle(self.cursor.x, self.cursor.y, self.cursor.r, filled=False)
+                axes.add_patch(
+                    patches.Circle(
+                        (self.x, self.y),
+                        self.r,
+                        edgecolor=self.stroke_color,
+                        facecolor="none",
+                        linewidth=self.line_width,
+                    )
+                )
             case 0o342:
-                end_x = self.cursor.x + self.cursor.r * math.cos(self.cursor.theta)
-                end_y = self.cursor.y + self.cursor.r * math.sin(self.cursor.theta)
-                self.renderer.draw_line(self.cursor.x, self.cursor.y, end_x, end_y)
+                end_x = self.x + self.r * math.cos(self.theta)
+                end_y = self.y + self.r * math.sin(self.theta)
+                axes.plot([self.x, end_x], [self.y, end_y], color=self.stroke_color, linewidth=self.line_width)
             case 0o343:
-                self.renderer.draw_arc(
-                    self.cursor.x,
-                    self.cursor.y,
-                    self.cursor.r,
-                    self.cursor.theta,
-                    self.cursor.theta_step,
+                axes.add_patch(
+                    patches.Arc(
+                        (self.x, self.y),
+                        2 * self.r,
+                        2 * self.r,
+                        angle=0,
+                        theta1=math.degrees(self.theta - self.theta_step),
+                        theta2=math.degrees(self.theta + self.theta_step),
+                        edgecolor=self.stroke_color,
+                        linewidth=self.line_width,
+                    )
                 )
             case 0o344:
-                end_x = self.cursor.x + self.cursor.r * math.cos(self.cursor.theta)
-                end_y = self.cursor.y + self.cursor.r * math.sin(self.cursor.theta)
-                self.renderer.line_to(end_x, end_y)
+                end_x = self.x + self.r * math.cos(self.theta)
+                end_y = self.y + self.r * math.sin(self.theta)
+                self.path_vertices.append((end_x, end_y))
+                self.path_codes.append(Path.LINETO)
             case 0o347:
-                self.renderer.draw_circle(self.cursor.x, self.cursor.y, self.cursor.r, filled=True)
-
+                axes.add_patch(
+                    patches.Circle(
+                        (self.x, self.y),
+                        self.r,
+                        edgecolor=self.stroke_color,
+                        facecolor=self.fill_color,
+                        linewidth=self.line_width,
+                    )
+                )
             case 0o350:
-                self.cursor.theta_step /= 2
+                self.theta_step /= 2
             case 0o351:
-                self.cursor.theta_step *= 2
+                self.theta_step *= 2
             case 0o352:
-                self.cursor.theta_step /= 3
+                self.theta_step /= 3
             case 0o353:
-                self.cursor.theta_step *= 3
+                self.theta_step *= 3
             case 0o354:
-                self.renderer.end_path(closed=True, filled=False)
-
+                self.finish_path(axes, closed=True, filled=False)
             case 0o362:
-                self.renderer.begin_path(self.cursor.x, self.cursor.y)
+                self.path_vertices = [(self.x, self.y)]
+                self.path_codes = [Path.MOVETO]
             case 0o363:
-                self.renderer.end_path(closed=True, filled=True)
+                self.finish_path(axes, closed=True, filled=True)
             case 0o364:
-                self.renderer.end_path(closed=False, filled=False)
+                self.finish_path(axes, closed=False, filled=False)
             case 0o365:
-                self.renderer.draw_text(self.cursor, self.canvas.theta0)
-                self.cursor.word = ""
+                axes.text(
+                    self.x,
+                    self.y,
+                    self.word,
+                    color=self.stroke_color,
+                    fontsize=self.r,
+                    fontfamily=self.font,
+                    rotation=-math.degrees(self.theta - self.theta0),
+                    rotation_mode="anchor",
+                )
+                self.word = ""
             case 0o366:
-                self.bezier_start = (self.cursor.x, self.cursor.y)
-                self.cursor.bezier.control_x1 = self.cursor.x + self.cursor.r * math.cos(self.cursor.theta)
-                self.cursor.bezier.control_y1 = self.cursor.y + self.cursor.r * math.sin(self.cursor.theta)
+                self.bezier["start_x"] = self.x
+                self.bezier["start_y"] = self.y
+                self.bezier["control_x1"] = self.x + self.r * math.cos(self.theta)
+                self.bezier["control_y1"] = self.y + self.r * math.sin(self.theta)
             case 0o367:
-                self.cursor.bezier.end_x = self.cursor.x
-                self.cursor.bezier.end_y = self.cursor.y
-                self.cursor.bezier.control_x2 = self.cursor.x + self.cursor.r * math.cos(self.cursor.theta)
-                self.cursor.bezier.control_y2 = self.cursor.y + self.cursor.r * math.sin(self.cursor.theta)
-                start_x, start_y = self.bezier_start
-                self.renderer.draw_cubic_bezier(start_x, start_y, self.cursor.bezier)
-
+                self.bezier["end_x"] = self.x
+                self.bezier["end_y"] = self.y
+                self.bezier["control_x2"] = self.x + self.r * math.cos(self.theta)
+                self.bezier["control_y2"] = self.y + self.r * math.sin(self.theta)
+                vertices = [
+                    (self.bezier["start_x"], self.bezier["start_y"]),
+                    (self.bezier["control_x1"], self.bezier["control_y1"]),
+                    (self.bezier["control_x2"], self.bezier["control_y2"]),
+                    (self.bezier["end_x"], self.bezier["end_y"]),
+                ]
+                codes = [Path.MOVETO, Path.CURVE4, Path.CURVE4, Path.CURVE4]
+                axes.add_patch(
+                    patches.PathPatch(
+                        Path(vertices, codes),
+                        edgecolor=self.stroke_color,
+                        facecolor="none",
+                        linewidth=self.line_width,
+                    )
+                )
             case 0o370:
-                self.cursor_stack.append(copy.deepcopy(self.cursor))
+                self.cursor_stack.append(
+                    (self.x, self.y, self.r, self.word, self.theta, self.theta_step, self.scale_factor, self.font, self.bezier.copy())
+                )
             case 0o371:
-                if self.cursor_stack:
-                    self.cursor = self.cursor_stack.pop()
+                (
+                    self.x,
+                    self.y,
+                    self.r,
+                    self.word,
+                    self.theta,
+                    self.theta_step,
+                    self.scale_factor,
+                    self.font,
+                    self.bezier,
+                ) = self.cursor_stack.pop()
 
-    def draw_glyph(self, glyph=None, axes=None):
-        target = self.clean_slot(glyph if glyph is not None else self.glyph)
-        if axes is None:
-            figure, axes = pyplot.subplots(figsize=(4, 4))
-        else:
-            figure = axes.figure
-        self.reset_cursor()
-        self.renderer = MatplotlibRenderer(axes, self.canvas, self.style)
-        self.renderer.setup_axes()
-        for action in target:
-            self.execute_action(action)
-        return figure, axes
-
-    def spell_glyph(self, glyph=None, axes=None):
-        target = self.clean_slot(glyph if glyph is not None else self.glyph)
-        self.canvas.x0 = 30.0
-        self.canvas.y0 = 50.0 + self.canvas.unit
-        self.style.lines[0] = 2.0
-        if axes is None:
-            figure, axes = pyplot.subplots(figsize=(6, 4))
-        else:
-            figure = axes.figure
-        self.reset_cursor()
-        self.renderer = MatplotlibRenderer(axes, self.canvas, self.style)
-        self.renderer.setup_axes()
-        for action in target:
-            self.execute_action(action + 0o1000 if action < 0o1000 else action)
-            if self.cursor.x > self.canvas.width - self.canvas.unit - 10:
-                self.cursor.x = 10.0
-                self.cursor.y += self.canvas.unit + 10.0
-        return figure, axes
-
-    def show(self, spell=False):
-        if spell:
-            self.spell_glyph()
-        else:
-            self.draw_glyph()
-        pyplot.show()
+    def finish_path(self, axes, closed=False, filled=False):
+        if not self.path_vertices:
+            return
+        if closed:
+            self.path_vertices.append(self.path_vertices[0])
+            self.path_codes.append(Path.CLOSEPOLY)
+        axes.add_patch(
+            patches.PathPatch(
+                Path(self.path_vertices, self.path_codes),
+                edgecolor=self.stroke_color,
+                facecolor=self.fill_color if filled else "none",
+                linewidth=self.line_width,
+            )
+        )
+        self.path_vertices = []
+        self.path_codes = []
 
 
-default_machine = None
+gvm = GVM()
+if os.path.exists("hypercube.json"):
+    gvm.load_hypercube("hypercube.json")
 
 
-def load(file_path="hypercube.json"):
-    global default_machine
-    default_machine = Geometron.from_json_file(file_path)
-    return default_machine
+def load(filename="hypercube.json"):
+    return gvm.load_hypercube(filename)
 
 
-def machine():
-    global default_machine
-    if default_machine is None:
-        if Path("hypercube.json").exists():
-            default_machine = Geometron.from_json_file("hypercube.json")
-        else:
-            default_machine = Geometron()
-    return default_machine
+def save(filename="hypercube.json"):
+    gvm.save_hypercube(filename)
 
 
-def draw(address_or_glyph=None, axes=None):
-    current_machine = machine()
-    if isinstance(address_or_glyph, int):
-        current_machine.select_address(address_or_glyph)
-        return current_machine.draw_glyph(axes=axes)
-    return current_machine.draw_glyph(glyph=address_or_glyph, axes=axes)
+def draw(target=None, axes=None):
+    if isinstance(target, int):
+        gvm.glyph = gvm.hypercube[target]
+    elif target is not None:
+        gvm.glyph = target
+    return gvm.draw_glyph(axes=axes)
 
 
-def spell(address_or_glyph=None, axes=None):
-    current_machine = machine()
-    if isinstance(address_or_glyph, int):
-        current_machine.select_address(address_or_glyph)
-        return current_machine.spell_glyph(axes=axes)
-    return current_machine.spell_glyph(glyph=address_or_glyph, axes=axes)
+def spell(target=None, axes=None):
+    if isinstance(target, int):
+        gvm.glyph = gvm.hypercube[target]
+    elif target is not None:
+        gvm.glyph = target
+    return gvm.spell_glyph(axes=axes)
 
 
 def magic(*actions):
-    return machine().magic(*actions)
-
-
-def save(file_path="hypercube.json"):
-    return machine().save_hypercube(file_path)
+    for action in actions:
+        gvm.root_magic(action)
+    return gvm
